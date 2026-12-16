@@ -17,8 +17,7 @@
 
 .fanart-page {
     display: flex ;
-    flex-direction: row ;
-    align-items: flex-start;
+    align-items: center;
     gap: 20px;    
 }
 
@@ -40,4 +39,7 @@
 .fanart-info {
     display: block;
     flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
 }
