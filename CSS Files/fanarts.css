@@ -1,11 +1,13 @@
 .gallery {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    columns: 6;
+    column-gap: 20px;
     gap: 20px;
     padding: 120px;
 }
 
 .fanarts {
+    margin-bottom: 15px;
+    overflow: hidden;
     align-self: start;
     background-color: #f5f5f5;
     padding: 12px;
@@ -13,8 +15,29 @@
     text-align: center;
 }
 
+.fanart-page {
+    display: flex ;
+    flex-direction: row ;
+    align-items: flex-start;
+    gap: 20px;    
+}
+
+.fanart-page img {
+    padding: 12px;
+    width: 40%;
+    height: auto;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+}
+
 .fanarts img {
+    display: block;
     max-width: 100%;
     height: auto;
     border-radius: 8px;
+}
+
+.fanart-info {
+    display: block;
+    flex: 1;
 }
